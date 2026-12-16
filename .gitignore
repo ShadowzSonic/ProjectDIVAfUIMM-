@@ -1,0 +1,15 @@
+*.obj
+*.lib
+*.exp
+*.dll
+*.exe
+*.pdb
+*.zip
+*.log
+*.wav
+*.ogg
+*.ilk
+.vs/
+__pycache__/
+/release/
+/mod/rom/

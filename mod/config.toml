@@ -1,0 +1,7 @@
+enabled = true
+name = "DIVA f Song Select"
+author = "ShadowzSonic"
+description = "Project DIVA F song selection, setup and music, plus a gameplay HUD and pause menu for New Classics Console charts."
+version = "1.5.6"
+dll = ["DivaFSongSelect-1.5.6.dll"]
+include = ["."]
